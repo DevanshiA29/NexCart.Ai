@@ -26,21 +26,37 @@ AI Layer:
 
 ## Dataset Sources
 
-* Public ecommerce product descriptions
-* Review datasets for sentiment analysis
-* Open NLP corpora for model fine-tuning
+*
+*
+*
 
-## How It Works
+## Input options:
 
-1. Upload product descriptions or review datasets.
-2. AI models extract insights, sentiment, and positioning signals.
-3. Dashboard visualizes results for quick business decisions.
+	•	Product URL
+	•	Product description text
+	•	Optional image
+
+
+## Output:
+
+*Structured product insights
+*Sentiment summary
+*Competitor positioning :-less scrolling, more clarity.
+*Marketing recommendations
+
 
 ## Project Goals
 
 * Reduce manual product research time
 * Provide structured ecommerce intelligence
 * Enable data-driven marketing and product strategy
+
+# Model flags:
+“Battery life stronger than competitors”
+“Price slightly higher but durability better”
+Buyer feels informed, not manipulated by marketing fluff.
+
+That reduces buyer regret. Retailers secretly love that too.
 
 ## Future Enhancements
 
